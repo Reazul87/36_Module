@@ -27,7 +27,11 @@ export default function Extend({ task, isDone }) {
   // }
   // return taskList;
 
-  return (isDone? <h5 style={taskStyle}>Done : {task}</h5>: <h5 style={taskStyle}>Done : {task}</h5> )
+  return isDone ? (
+    <h5 style={taskStyle}>Done : {task}</h5>
+  ) : (
+    <h5 style={taskStyle}>Pending : {task}</h5>
+  );
 
   // return isDone && <h4 style={taskStyle}>Done : {task}</h4>;
   // If left side is true execute right side .
